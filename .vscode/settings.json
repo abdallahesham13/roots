@@ -1,0 +1,4 @@
+{
+  "nuxt.isNuxtApp": true,
+  "i18n-ally.localesPaths": ["lang"]
+}

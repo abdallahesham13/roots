@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32.185" height="39.606" viewBox="0 0 32.185 39.606">
+  <g id="vuesax_twotone_mobile" data-name="vuesax/twotone/mobile" transform="translate(1.25 1.25)">
+    <g id="mobile">
+      <path id="Vector" d="M29.685,9.277V27.83c0,7.421-1.855,9.277-9.277,9.277H9.277C1.855,37.106,0,35.251,0,27.83V9.277C0,1.855,1.855,0,9.277,0H20.408C27.83,0,29.685,1.855,29.685,9.277Z" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+      <path id="Vector-2" data-name="Vector" d="M7.421,0H0" transform="translate(11.132 6.494)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" opacity="0.4"/>
+      <path id="Vector-3" data-name="Vector" d="M5.751,2.876A2.876,2.876,0,1,1,2.876,0,2.876,2.876,0,0,1,5.751,2.876Z" transform="translate(11.967 25.974)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" opacity="0.4"/>
+    </g>
+  </g>
+</svg>

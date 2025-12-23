@@ -1,0 +1,46 @@
+{
+  "name": "CAYAN",
+  "version": "1.0.0",
+  "description": "CAYAN",
+  "author": "misara adel hammed <info@cayan.co>",
+  "private": true,
+  "scripts": {
+    "dev": "nuxt",
+    "build": "nuxt build",
+    "start": "nuxt start",
+    "generate": "nuxt generate"
+  },
+  "dependencies": {
+    "@fancyapps/ui": "^5.0.32",
+    "@nuxtjs/axios": "^5.12.5",
+    "@nuxtjs/gtm": "^2.4.0",
+    "@nuxtjs/pwa": "^3.3.5",
+    "@nuxtjs/sitemap": "^2.4.0",
+    "@nuxtjs/toast": "^3.3.1",
+    "date-fns": "^2.23.0",
+    "js-cookie": "^2.2.1",
+    "lord-icon-element": "^3.3.3",
+    "lottie-web": "^5.9.3",
+    "moment": "^2.29.4",
+    "nuxt": "^2.15.0",
+    "nuxt-i18n": "^6.28.1",
+    "swiper": "^5.4.5",
+    "tailwindcss-logical": "^1.4.0",
+    "vue-awesome-swiper": "^4.1.1",
+    "vue-cal": "^3.10.1",
+    "vue-scrollto": "^2.20.0",
+    "vue-wow": "^1.2.0"
+  },
+  "devDependencies": {
+    "@nuxt/postcss8": "^1.1.3",
+    "@nuxt/types": "^2.15.4",
+    "@nuxtjs/tailwindcss": "^4.0.3",
+    "autoprefixer": "^10.4.2",
+    "nuxt-font-loader": "^1.1.3",
+    "postcss": "^8.4.5",
+    "sass": "^1.37.5",
+    "sass-loader": "^10.2.0",
+    "tailwindcss": "^3.0.15",
+    "webpack": "^4.46.0"
+  }
+}

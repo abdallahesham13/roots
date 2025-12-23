@@ -1,0 +1,18 @@
+:root {
+  --primary: #4F2060;
+  --primary-gradient: linear-gradient(90deg, #EFD16D 0%, #6F2D87 100%);
+  --secondary: #83733C;
+  --primaryLight: #fdf7f6;
+  --light: #fff;
+  --semiDark: #737373;
+  --dark: #021025;
+  --gradient: linear-gradient(98.59deg, #646566 35.11%, #646566 214.81%);
+  --gradient-dark: linear-gradient(98.59deg, #646566 35.11%, #646566 214.81%);
+  --primary-filter: invert(17%) sepia(44%) saturate(1532%) hue-rotate(250deg) brightness(93%) contrast(101%);
+  --secondary-filter: invert(90%) sepia(12%) saturate(625%) hue-rotate(90deg)
+    brightness(90%) contrast(89%);
+  --light-filter: brightness(0) saturate(100%) invert(100%) sepia(0%)
+    saturate(7461%) hue-rotate(45deg) brightness(97%) contrast(100%);
+  --dark-filter: invert(96%) sepia(4%) saturate(0%) hue-rotate(2deg)
+    brightness(102%) contrast(99%);
+}
